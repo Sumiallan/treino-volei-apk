@@ -1,0 +1,7 @@
+{
+  "versionCode": 12,
+  "versionName": "0.1.12",
+  "apk": "treino-volei-0.1.12.apk",
+  "sha256": "11101d556ca6287236afb9aaa25049990bd46b5eefa96e98603e73a0261a1015",
+  "notas": "Corrige vídeos do YouTube que não tocavam (erro 152)"
+}
